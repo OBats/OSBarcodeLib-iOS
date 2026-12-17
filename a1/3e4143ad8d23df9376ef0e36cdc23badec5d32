@@ -1,0 +1,27 @@
+README.md
+  s_f335b026b39e86::t_5597be8ced3ec9 102
+Sources/OSBarcodeLib/Models/OSBARCScanParameters.swift
+  s_f335b026b39e86::t_51b2b097960267 26-28,36-37,46
+Sources/OSBarcodeLib/Scanner/CameraManager/OSBARCCaptureOutputDecoder.swift
+  s_f335b026b39e86::t_bc7e2235db265c 16-17,34-35,40,108-110
+Sources/OSBarcodeLib/Scanner/OSBARCScannerBehaviour.swift
+  s_f335b026b39e86::t_b550a1e7b5f8e3 43-44,61-62
+Sources/OSBarcodeLib/Scanner/OSBARCScannerView.swift
+  s_f335b026b39e86::t_ce9e672acafe5f 32-34,77
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "a13e4143ad8d23df9376ef0e36cdc23badec5d32",
+  "prompts": {},
+  "sessions": {
+    "s_f335b026b39e86": {
+      "agent_id": {
+        "tool": "github-copilot-cli",
+        "id": "f522e669-f680-4bd6-b08f-320015ea061c",
+        "model": "claude-opus-5.5"
+      },
+      "human_author": "obats <orest.bats@gmail.com>"
+    }
+  }
+}
